@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "DocumentManagementPOC.Triggers": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7139",
+      "launchBrowser": false
+    }
+  }
+}
